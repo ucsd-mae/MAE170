@@ -83,7 +83,7 @@ void loop() {
 
     if (cooling == 0) {                         // if not in cooling mode
       if (Tplate < Tset) {
-        analogWrite(bulb, 150); // plate is below set point
+        analogWrite(bulb, 225); // plate is below set point
       }
       if (Tplate > Tset) {
         analogWrite(bulb, 0); // plate is above set point
