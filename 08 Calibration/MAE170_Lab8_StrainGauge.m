@@ -60,7 +60,7 @@ ys = lineOfBestFit(1) * xs + lineOfBestFit(2);
 plot(xs, ys, "--");
 legend("Strain vs. measured change in resistance", "Linear Regression")
 % nicely format calculated values and report on plot
-lineOfBestFitString = sprintf("Linear Regression Result:\n$\\epsilon = %.4f \\cdot \\Delta R / R + %.2f $", lineOfBestFit(1), lineOfBestFit(2));
+lineOfBestFitString = sprintf("Linear Regression Result:\n$\\epsilon = %.4f \\cdot \\Delta R / R + %.7f $", lineOfBestFit(1), lineOfBestFit(2));
 dim = [.2 .7 .1 .1];
 annotation("textbox", dim, "String",lineOfBestFitString, "Interpreter","latex",'FitBoxToText','on');
 
