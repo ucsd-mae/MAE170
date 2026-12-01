@@ -1,5 +1,5 @@
-int trigPin = 3;
-int echoPin = 2;
+int trigPin = 2;
+int echoPin = 3;
 long duration;
 int distance;
 
